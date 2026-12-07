@@ -1,0 +1,11 @@
+# Filter lists (uBlock Origin / Adblock Plus format). One URL per line.
+# Downloaded on start and refreshed daily. Restart the service after editing:
+#   sudo systemctl restart adproxy
+
+https://easylist.to/easylist/easylist.txt
+https://easylist.to/easylist/easyprivacy.txt
+https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters.txt
+https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=0&mimetype=plaintext
+
+# Optional: Indian regional ads (remove the # to enable)
+# https://easylist-downloads.adblockplus.org/indianlist.txt

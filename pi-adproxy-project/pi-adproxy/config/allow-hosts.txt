@@ -1,0 +1,4 @@
+# Hosts that are never blocked, even if a filter list says so.
+# Use this when blocking breaks something you need. Subdomains included.
+# Restart after editing:  sudo systemctl restart adproxy
+

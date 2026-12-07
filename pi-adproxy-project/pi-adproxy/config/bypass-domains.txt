@@ -1,0 +1,49 @@
+# Domains the Pi never decrypts. Subdomains are included automatically.
+# The PAC file sends these DIRECT, so their traffic doesn't touch the Pi at all.
+# Add a domain here if a site or app breaks. Restart both services after editing:
+#   sudo systemctl restart adproxy adproxy-pac
+
+# --- Heavy media / CDNs (video, images, downloads) ---
+googlevideo.com
+ytimg.com
+ggpht.com
+gvt1.com
+gvt2.com
+cdninstagram.com
+fbcdn.net
+whatsapp.net
+nflxvideo.net
+nflxso.net
+nflximg.net
+aiv-cdn.net
+aiv-delivery.net
+scdn.co
+spotifycdn.com
+video.twimg.com
+pbs.twimg.com
+steamcontent.com
+dl.google.com
+
+# --- Phone system services (break if intercepted) ---
+apple.com
+icloud.com
+icloud-content.com
+mzstatic.com
+cdn-apple.com
+apple-cloudkit.com
+connectivitycheck.gstatic.com
+play.googleapis.com
+
+# --- Banking & payments (never decrypt) ---
+paytm.com
+phonepe.com
+npci.org.in
+razorpay.com
+paypal.com
+stripe.com
+onlinesbi.sbi
+sbi.co.in
+hdfcbank.com
+icicibank.com
+axisbank.com
+kotak.com
